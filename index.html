@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shashank Salapur | Developer</title>
+    <meta name="description" content="Android Developer | Python Backend Engineer. Building things that actually ship.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Background Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-content">
+            <div class="logo">SS.</div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hi there, I'm <span class="wave">👋</span></p>
+                <h1 class="name">Shashank Salapur</h1>
+                <h2 class="title">Android Developer <span class="highlight">|</span> Python Backend Engineer</h2>
+                <div class="typewriter-container">
+                    <span class="typewriter-text"></span><span class="cursor">|</span>
+                </div>
+                
+                <div class="social-links">
+                    <a href="mailto:sksalapur@gmail.com" target="_blank" class="social-btn btn-email">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                    <a href="https://linkedin.com/in/sksalapur" target="_blank" class="social-btn btn-linkedin">
+                        <i class="fab fa-linkedin-in"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/sksalapur" target="_blank" class="social-btn btn-github">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+                <div class="status-badge">
+                    <span class="status-dot"></span> Open To Remote & Freelance
+                </div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about reveal">
+            <div class="section-header">
+                <h2><i class="fas fa-bolt"></i> What I Do</h2>
+            </div>
+            <div class="about-card glass">
+                <p>I'm a developer who's comfortable across the full stack. My sweet spot is building <strong>complete, deployed products</strong>, not just prototypes.</p>
+                <p>Every project here has a README, a real usecase, and code that runs in production.</p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills reveal">
+            <div class="section-header">
+                <h2><i class="fas fa-code"></i> Skills Arsenal</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-brain"></i> AI / ML</h3>
+                    <div class="tags">
+                        <span class="tag">Firestore Vector Search</span>
+                        <span class="tag">Groq LLaMA</span>
+                        <span class="tag">Google Gemini</span>
+                        <span class="tag">scikit-learn</span>
+                        <span class="tag">LIME</span>
+                        <span class="tag">VADER</span>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fab fa-android"></i> Android</h3>
+                    <div class="tags">
+                        <span class="tag">Kotlin</span>
+                        <span class="tag">Jetpack Compose</span>
+                        <span class="tag">MVVM</span>
+                        <span class="tag">Dagger Hilt</span>
+                        <span class="tag">Bluetooth RFCOMM</span>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Render</span>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-globe"></i> Web</h3>
+                    <div class="tags">
+                        <span class="tag">Next.js</span>
+                        <span class="tag">React</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">TailwindCSS</span>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3><i class="fas fa-microchip"></i> IoT / Hardware</h3>
+                    <div class="tags">
+                        <span class="tag">OBD2/ELM327</span>
+                        <span class="tag">Room Database</span>
+                        <span class="tag">Foreground Services</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects reveal">
+            <div class="section-header">
+                <h2><i class="fas fa-rocket"></i> Featured Projects</h2>
+            </div>
+
+            <!-- Spotlight Project -->
+            <a href="https://github.com/sksalapur/MotoCortex" target="_blank" class="spotlight-card glass tilt" data-tilt>
+                <div class="spotlight-content">
+                    <div class="project-header">
+                        <h3 class="project-title">🏍️ MotoCortex <span class="badge-new">NEW</span></h3>
+                        <span class="github-link"><i class="fab fa-github"></i> View Source</span>
+                    </div>
+                    <p class="project-subtitle">Next-Gen Motorcycle Telemetry & Diagnostics Dashboard</p>
+                    <p class="project-desc">Privacy-first, 100% offline Android HUD for real-time engine metrics. Bluetooth RFCOMM with reflection fallback for cheap ELM327 adapters, smart ignition detection, calibrated throttle display, and background trip recording via Foreground Services + WakeLocks.</p>
+                    <div class="tech-stack">
+                        <span class="tech kotlin">Kotlin 2.0+</span>
+                        <span class="tech compose">Jetpack Compose</span>
+                        <span class="tech bluetooth">Bluetooth RFCOMM</span>
+                        <span class="tech obd">OBD2 / ELM327</span>
+                        <span class="tech room">Room DB</span>
+                        <span class="tech android">Foreground Services</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Projects Grid -->
+            <div class="project-grid">
+                <!-- RoutePix -->
+                <a href="https://github.com/sksalapur/RoutePix" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>📸 RoutePix</h3>
+                    </div>
+                    <p class="project-subtitle">Unlimited Telegram Cloud Albums + AI Search</p>
+                    <p class="project-desc">Zero-cost collaborative photo sharing via Telegram Bot API. WorkManager uploads, AES-256-GCM encryption, and on-device ML Kit semantic search.</p>
+                    <div class="tech-stack">
+                        <span class="tech kotlin">Kotlin</span>
+                        <span class="tech compose">Compose</span>
+                        <span class="tech telegram">Telegram API</span>
+                        <span class="tech mlkit">ML Kit</span>
+                    </div>
+                </a>
+
+                <!-- SanatanaGPT -->
+                <a href="https://github.com/sksalapur/SanatanaGPT" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>🕉️ SanatanaGPT</h3>
+                    </div>
+                    <p class="project-subtitle">RAG Chatbot Grounded in Hindu Scriptures</p>
+                    <p class="project-desc">Firestore vector search over embeddings to provide context to Groq/Gemini LLMs, citing exact verses for every answer.</p>
+                    <div class="tech-stack">
+                        <span class="tech nextjs">Next.js</span>
+                        <span class="tech fastapi">FastAPI</span>
+                        <span class="tech ai">LLaMA | Gemini</span>
+                    </div>
+                </a>
+
+                <!-- ReviewTrust AI -->
+                <a href="https://github.com/sksalapur/ReviewTrust" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>🛡️ ReviewTrust AI</h3>
+                    </div>
+                    <p class="project-subtitle">Fake review detector for 5 E-Commerce Platforms</p>
+                    <p class="project-desc">6-stage ML pipeline (TF-IDF + AdaBoost) giving a Trust Score with LIME per-review reasoning.</p>
+                    <div class="tech-stack">
+                        <span class="tech python">Python</span>
+                        <span class="tech fastapi">FastAPI</span>
+                        <span class="tech kotlin">Kotlin</span>
+                    </div>
+                </a>
+
+                <!-- GSMArena Scraper -->
+                <a href="https://github.com/sksalapur/gsmarena-scraper" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>📱 GSMArena Scraper</h3>
+                    </div>
+                    <p class="project-subtitle">Anti-Bot E-Commerce Data Pipeline</p>
+                    <p class="project-desc">Massive-scale extraction of 2,750+ smartphones into a strictly typed SQLite relational database using proxy rotation.</p>
+                    <div class="tech-stack">
+                        <span class="tech python">Python</span>
+                        <span class="tech sqlite">SQLite</span>
+                        <span class="tech dataeng">Data Engineering</span>
+                    </div>
+                </a>
+
+                <!-- NextStop -->
+                <a href="https://github.com/sksalapur/NextStop" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>🚌 NextStop</h3>
+                    </div>
+                    <p class="project-subtitle">Real-time School Bus GPS Tracking</p>
+                    <p class="project-desc">Live GPS push every 4s, Haversine ETA, FMC proximity alerts, and role-based Compose UI (Driver/Student/Admin).</p>
+                    <div class="tech-stack">
+                        <span class="tech kotlin">Kotlin</span>
+                        <span class="tech firebase">Firebase</span>
+                        <span class="tech maps">Google Maps</span>
+                    </div>
+                </a>
+
+                <!-- TerraSync -->
+                <a href="https://github.com/sksalapur/TerraSync" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>🌍 TerraSync</h3>
+                    </div>
+                    <p class="project-subtitle">Geotechnical Engineering & Soil Tracking</p>
+                    <p class="project-desc">Real-time soil permeability computation (k-values) and live site risk-inference using the Google Gemini AI SDK.</p>
+                    <div class="tech-stack">
+                        <span class="tech compose">Compose</span>
+                        <span class="tech ai">Gemini AI</span>
+                        <span class="tech firebase">Firebase</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact reveal">
+            <div class="section-header" style="text-align: center; margin-bottom: 30px;">
+                <h2><i class="fas fa-paper-plane"></i> Let's Connect</h2>
+            </div>
+            <div class="contact-card glass">
+                <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                <div class="contact-buttons">
+                    <a href="mailto:sksalapur@gmail.com" class="contact-btn">
+                        <i class="fas fa-envelope"></i> sksalapur@gmail.com
+                    </a>
+                    <a href="https://linkedin.com/in/sksalapur" target="_blank" class="contact-btn">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p>Designed & Built by <strong>Shashank Salapur</strong></p>
+                <div class="footer-socials">
+                    <a href="https://github.com/sksalapur" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sksalapur" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:sksalapur@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p class="copyright">© 2026. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
