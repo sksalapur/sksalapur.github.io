@@ -36,7 +36,8 @@ const textElement = document.querySelector('.typewriter-text');
 const phrases = [
     "Building Things That Actually Ship",
     "Android | Kotlin | Jetpack Compose",
-    "Python | FastAPI | ML Pipelines"
+    "Python | FastAPI | Cloudflare Workers",
+    "Audio HAL | Native C | ML Pipelines"
 ];
 let phraseIndex = 0;
 let letterIndex = 0;
@@ -90,7 +91,7 @@ function reveal() {
             }
         });
     }, {
-        threshold: 0.15 // Trigger when 15% of element is visible
+        threshold: 0.05 // Trigger reliably even on tall sections across smaller viewports
     });
 
     reveals.forEach((element) => {

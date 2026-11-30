@@ -472,6 +472,15 @@ section {
     padding: 8px 16px;
     border-radius: 50px;
     transition: var(--transition-standard);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.spotlight-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 .github-link:hover {
@@ -523,6 +532,13 @@ section {
 .dataeng { border-bottom: 2px solid #FF9900; }
 .firebase { border-bottom: 2px solid #FFCA28; }
 .maps { border-bottom: 2px solid #34A853; }
+.cloudflare { border-bottom: 2px solid #F38020; }
+.ts { border-bottom: 2px solid #3178C6; }
+.sql { border-bottom: 2px solid #00D2FF; }
+.audio { border-bottom: 2px solid #00E5FF; }
+.hal { border-bottom: 2px solid #FF416C; }
+.c { border-bottom: 2px solid #A8B9CC; }
+.shell { border-bottom: 2px solid #4EAA25; }
 
 /* Grid Layout */
 .project-grid {
