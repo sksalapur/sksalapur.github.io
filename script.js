@@ -36,7 +36,7 @@ const textElement = document.querySelector('.typewriter-text');
 const phrases = [
     "Building Things That Actually Ship",
     "Android | Kotlin | Jetpack Compose",
-    "Python | FastAPI | Cloudflare Workers",
+    "Python | FastAPI | Next.js & RAG",
     "Audio HAL | Native C | ML Pipelines"
 ];
 let phraseIndex = 0;
