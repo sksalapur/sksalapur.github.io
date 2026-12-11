@@ -539,6 +539,9 @@ section {
 .hal { border-bottom: 2px solid #FF416C; }
 .c { border-bottom: 2px solid #A8B9CC; }
 .shell { border-bottom: 2px solid #4EAA25; }
+.androidauto { border-bottom: 2px solid #3DDC84; }
+.java { border-bottom: 2px solid #ED8B00; }
+.lsposed { border-bottom: 2px solid #FF416C; }
 
 /* Grid Layout */
 .project-grid {
@@ -559,6 +562,85 @@ section {
 
 .project-card .project-desc {
     flex-grow: 1; /* Pushes tech stack to bottom */
+}
+
+/* Additional OSS & Systems Strip */
+.more-projects-heading {
+    margin-top: 55px;
+    margin-bottom: 24px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-main);
+}
+
+.more-projects-heading i {
+    color: var(--accent-cyan);
+}
+
+.more-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.mini-project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    transition: var(--transition-standard);
+}
+
+.mini-project-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 210, 255, 0.35);
+}
+
+.mini-project-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.mini-project-tag {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.72rem;
+    color: var(--accent-cyan);
+    background: rgba(0, 210, 255, 0.1);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.mini-project-card p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.55;
+    margin-bottom: 14px;
+    flex-grow: 1;
+}
+
+.mini-project-links {
+    display: flex;
+    gap: 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.mini-project-links a {
+    color: var(--accent-cyan);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.mini-project-links a:hover {
+    text-decoration: underline;
 }
 
 /* Scroll Reveal Animations */

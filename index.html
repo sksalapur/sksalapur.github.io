@@ -94,6 +94,7 @@
                         <span class="tag">WorkManager</span>
                         <span class="tag">Room DB</span>
                         <span class="tag">Bluetooth RFCOMM</span>
+                        <span class="tag">Android Auto</span>
                     </div>
                 </div>
                 <div class="skill-category glass">
@@ -104,7 +105,8 @@
                         <span class="tag">Android HAL / JNI</span>
                         <span class="tag">USB DAC Audio</span>
                         <span class="tag">LSPosed / Xposed</span>
-                        <span class="tag">OBD2 / ELM327</span>
+                        <span class="tag">OBD2 / ISO-TP</span>
+                        <span class="tag">AGSL Shaders</span>
                         <span class="tag">Foreground Services</span>
                     </div>
                 </div>
@@ -208,8 +210,8 @@
                     <div class="project-header">
                         <h3>📡 LHDC for Camellia <span class="badge-new">NEW</span></h3>
                     </div>
-                    <p class="project-subtitle">Native C Codec Shim &amp; Binary Patchset (96kHz/24-bit)</p>
-                    <p class="project-desc">Enables 900 kbps LHDC v3/v5 on MediaTek Dimensity 700 via a native C ABI translation shim, Python ELF/JNI binary patching, and Dalvik Smali fixes packaged as a root module.</p>
+                    <p class="project-subtitle">Native C Codec Shim &amp; Binary Patchset (48kHz/24-bit)</p>
+                    <p class="project-desc">Enables up to 1000 kbps LHDC V3/V5 on MediaTek Dimensity 700 via a native C V3&rarr;V5 ABI shim, 2-frame A2DP batching, Fluoride TX queue tuning, Dalvik Smali fixes &amp; WebUI tuner.</p>
                     <div class="tech-stack">
                         <span class="tech c">C</span>
                         <span class="tech python">Python</span>
@@ -218,16 +220,16 @@
                 </a>
 
                 <!-- MotoCortex -->
-                <a href="https://github.com/sksalapur/MotoCortex" target="_blank" class="project-card glass tilt" data-tilt>
+                <a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous" target="_blank" class="project-card glass tilt" data-tilt>
                     <div class="project-header">
-                        <h3>🏍️ MotoCortex</h3>
+                        <h3>🏍️ MotoCortex <span class="badge-new">V2</span></h3>
                     </div>
-                    <p class="project-subtitle">Offline Motorcycle Telemetry &amp; Diagnostics HUD</p>
-                    <p class="project-desc">100% offline Android HUD for real-time engine metrics. Bluetooth RFCOMM with reflection fallback for ELM327 adapters, smart ignition detection, Room DB trip logging, and Foreground Services.</p>
+                    <p class="project-subtitle">Offline Motorcycle Telemetry, Android Auto &amp; ISO-TP HUD</p>
+                    <p class="project-desc">100% offline Kotlin HUD featuring ELM327 RFCOMM fallback, ISO-TP multi-frame DTC parsing, speed-density power/torque calibration, Android Auto CarAppService, UDP IMU lean bridge, AGSL shaders, Room v2 &amp; 15+ unit test suites.</p>
                     <div class="tech-stack">
                         <span class="tech kotlin">Kotlin 2.0+</span>
-                        <span class="tech bluetooth">RFCOMM</span>
-                        <span class="tech obd">OBD2 / ELM327</span>
+                        <span class="tech obd">OBD2 / ISO-TP</span>
+                        <span class="tech androidauto">Android Auto</span>
                         <span class="tech room">Room DB</span>
                     </div>
                 </a>
@@ -303,19 +305,45 @@
                     </div>
                 </a>
 
-                <!-- TerraSync -->
-                <a href="https://github.com/sksalapur/TerraSync" target="_blank" class="project-card glass tilt" data-tilt>
+                <!-- MIUI Back Gesture Width -->
+                <a href="https://github.com/sksalapur/MIUI-Back-Gesture-Width" target="_blank" class="project-card glass tilt" data-tilt>
                     <div class="project-header">
-                        <h3>🌍 TerraSync</h3>
+                        <h3>🎯 MIUI Back Gesture Width</h3>
                     </div>
-                    <p class="project-subtitle">Geotechnical Engineering &amp; Soil Tracking</p>
-                    <p class="project-desc">Real-time soil permeability computation (k-values) and live site risk-inference using the Google Gemini AI SDK.</p>
+                    <p class="project-subtitle">LSPosed Touch Pipeline Hook &amp; Custom APK Toolchain</p>
+                    <p class="project-desc">Runtime Java hook into MIUI/HyperOS launcher (com.miui.home) customizing touch trigger zones, inward swipe distance &amp; flick sensitivity, compiled via a zero-Gradle Python (aapt/d8/apksigner) pipeline.</p>
                     <div class="tech-stack">
-                        <span class="tech compose">Compose</span>
-                        <span class="tech ai">Gemini AI</span>
-                        <span class="tech firebase">Firebase</span>
+                        <span class="tech java">Java</span>
+                        <span class="tech lsposed">LSPosed / Xposed</span>
+                        <span class="tech python">Python Build</span>
                     </div>
                 </a>
+            </div>
+
+            <h3 class="more-projects-heading"><i class="fas fa-code-branch"></i> Open-Source Contributions &amp; Additional Work</h3>
+            <div class="more-projects-grid">
+                <div class="mini-project-card glass">
+                    <h4>iDroid <span class="mini-project-tag">OSS PR · C++ / Metal</span></h4>
+                    <p>Contributed C++/C/Go &amp; Metal patch to tiann/iDroid fixing Adreno 830 GPU mode, Spotlight CPU spin, and IconServices vm_copy bounds.</p>
+                    <div class="mini-project-links">
+                        <a href="https://github.com/sksalapur/iDroid/commit/3e3aadfedc051d83aa2cd7e7655c350ed184bb61" target="_blank"><i class="fab fa-github"></i> View Commit</a>
+                    </div>
+                </div>
+                <div class="mini-project-card glass">
+                    <h4>TaskSync <span class="mini-project-tag">Live Web · 2★</span></h4>
+                    <p>Real-time collaborative board &amp; activity feed with multi-stage workflow states built in React 18, Vite, TailwindCSS &amp; Firebase.</p>
+                    <div class="mini-project-links">
+                        <a href="https://tasksync-0711.web.app" target="_blank"><i class="fas fa-external-link-alt"></i> Live App</a>
+                        <a href="https://github.com/sksalapur/TaskSync" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                    </div>
+                </div>
+                <div class="mini-project-card glass">
+                    <h4>MIUI-Home-DT2S <span class="mini-project-tag">LSPosed · Java</span></h4>
+                    <p>Single-purpose Xposed hook adding native Double Tap to Sleep on empty launcher workspace areas without framework bloat.</p>
+                    <div class="mini-project-links">
+                        <a href="https://github.com/sksalapur/MIUI-Home-DT2S" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                    </div>
+                </div>
             </div>
         </section>
 
