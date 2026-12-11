@@ -542,6 +542,8 @@ section {
 .androidauto { border-bottom: 2px solid #3DDC84; }
 .java { border-bottom: 2px solid #ED8B00; }
 .lsposed { border-bottom: 2px solid #FF416C; }
+.react { border-bottom: 2px solid #61DAFB; }
+.vite { border-bottom: 2px solid #646CFF; }
 
 /* Grid Layout */
 .project-grid {

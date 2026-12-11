@@ -169,22 +169,21 @@
             <div class="spotlight-card glass tilt" data-tilt>
                 <div class="spotlight-content">
                     <div class="project-header">
-                        <h3 class="project-title">🎧 Timbre <span class="badge-new">NEW</span></h3>
+                        <h3 class="project-title">🏍️ MotoCortex <span class="badge-new">V2</span></h3>
                         <div class="spotlight-actions">
-                            <a href="https://github.com/sksalapur/Timbre" target="_blank" class="github-link"><i class="fab fa-github"></i> Android App</a>
-                            <a href="https://github.com/sksalapur/Timbre-addon-worker" target="_blank" class="github-link"><i class="fas fa-cloud"></i> Edge Worker</a>
-                            <a href="https://sksalapur.github.io/Timbre/" target="_blank" class="github-link"><i class="fas fa-external-link-alt"></i> Docs</a>
+                            <a href="https://github.com/sksalapur/MotoCortex" target="_blank" class="github-link"><i class="fab fa-github"></i> Main Repo</a>
+                            <a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous" target="_blank" class="github-link"><i class="fas fa-code-branch"></i> v2 Revamp</a>
                         </div>
                     </div>
-                    <p class="project-subtitle">Bit-Perfect 24-bit/192kHz Lossless Music Player &amp; Cloudflare Edge Gateway</p>
-                    <p class="project-desc">High-fidelity Android music streaming player with direct userspace USB DAC (UAC1/UAC2) hardware routing, 0ms queue artwork pre-warming, and honest Bluetooth LHDCv5/LDAC telemetry. Powered by a companion Cloudflare Workers + D1 (SQLite) edge addon resolver with Telegram bot token auth and daily quota enforcement.</p>
+                    <p class="project-subtitle">Offline Motorcycle Telemetry, Android Auto &amp; ISO-TP Diagnostics HUD</p>
+                    <p class="project-desc">100% offline, privacy-first Kotlin HUD architected end-to-end: Bluetooth RFCOMM reflection fallback for ELM327 adapters, ISO-TP multi-frame DTC parsing, speed-density power/torque calibration, Android Auto CarAppService, UDP IMU lean telemetry, AGSL shaders, Room v2 migrations &amp; 15+ unit test suites.</p>
                     <div class="tech-stack">
-                        <span class="tech kotlin">Kotlin</span>
+                        <span class="tech kotlin">Kotlin 2.0+</span>
                         <span class="tech compose">Jetpack Compose</span>
-                        <span class="tech audio">USB DAC / AudioTrack</span>
-                        <span class="tech cloudflare">Cloudflare Workers</span>
-                        <span class="tech ts">TypeScript</span>
-                        <span class="tech sql">D1 SQLite</span>
+                        <span class="tech obd">OBD2 / ISO-TP</span>
+                        <span class="tech androidauto">Android Auto</span>
+                        <span class="tech bluetooth">RFCOMM</span>
+                        <span class="tech room">Room DB</span>
                     </div>
                 </div>
             </div>
@@ -216,21 +215,6 @@
                         <span class="tech c">C</span>
                         <span class="tech python">Python</span>
                         <span class="tech shell">JNI / Smali</span>
-                    </div>
-                </a>
-
-                <!-- MotoCortex -->
-                <a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous" target="_blank" class="project-card glass tilt" data-tilt>
-                    <div class="project-header">
-                        <h3>🏍️ MotoCortex <span class="badge-new">V2</span></h3>
-                    </div>
-                    <p class="project-subtitle">Offline Motorcycle Telemetry, Android Auto &amp; ISO-TP HUD</p>
-                    <p class="project-desc">100% offline Kotlin HUD featuring ELM327 RFCOMM fallback, ISO-TP multi-frame DTC parsing, speed-density power/torque calibration, Android Auto CarAppService, UDP IMU lean bridge, AGSL shaders, Room v2 &amp; 15+ unit test suites.</p>
-                    <div class="tech-stack">
-                        <span class="tech kotlin">Kotlin 2.0+</span>
-                        <span class="tech obd">OBD2 / ISO-TP</span>
-                        <span class="tech androidauto">Android Auto</span>
-                        <span class="tech room">Room DB</span>
                     </div>
                 </a>
 
@@ -318,6 +302,20 @@
                         <span class="tech python">Python Build</span>
                     </div>
                 </a>
+
+                <!-- TaskSync -->
+                <a href="https://github.com/sksalapur/TaskSync" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>✅ TaskSync</h3>
+                    </div>
+                    <p class="project-subtitle">Real-Time Collaborative Workspace (Live Web App)</p>
+                    <p class="project-desc">Multi-stage task board with real-time state sync, collaborator permissions &amp; paginated activity feed hosted live on Firebase (tasksync-0711.web.app).</p>
+                    <div class="tech-stack">
+                        <span class="tech react">React 18</span>
+                        <span class="tech vite">Vite</span>
+                        <span class="tech firebase">Firebase</span>
+                    </div>
+                </a>
             </div>
 
             <h3 class="more-projects-heading"><i class="fas fa-code-branch"></i> Open-Source Contributions &amp; Additional Work</h3>
@@ -330,11 +328,10 @@
                     </div>
                 </div>
                 <div class="mini-project-card glass">
-                    <h4>TaskSync <span class="mini-project-tag">Live Web · 2★</span></h4>
-                    <p>Real-time collaborative board &amp; activity feed with multi-stage workflow states built in React 18, Vite, TailwindCSS &amp; Firebase.</p>
+                    <h4>Timbre-addon-worker <span class="mini-project-tag">Cloudflare · TS / D1</span></h4>
+                    <p>Standalone 100% original TypeScript Cloudflare Worker + D1 SQLite resolver with Telegram bot auth and strict daily quota enforcement.</p>
                     <div class="mini-project-links">
-                        <a href="https://tasksync-0711.web.app" target="_blank"><i class="fas fa-external-link-alt"></i> Live App</a>
-                        <a href="https://github.com/sksalapur/TaskSync" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                        <a href="https://github.com/sksalapur/Timbre-addon-worker" target="_blank"><i class="fab fa-github"></i> Repo</a>
                     </div>
                 </div>
                 <div class="mini-project-card glass">

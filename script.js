@@ -113,16 +113,23 @@ window.addEventListener('scroll', () => {
 });
 
 // Vanilla 3D Tilt Effect Injection
-// We dynamically load the vanilla-tilt library for the 3D hover effects on cards
+// Subtle, restrained perspective tilt for spotlight and project cards
 const script = document.createElement('script');
 script.src = "https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js";
 script.onload = () => {
-    VanillaTilt.init(document.querySelectorAll(".tilt"), {
-        max: 10,
-        speed: 400,
+    VanillaTilt.init(document.querySelectorAll(".spotlight-card.tilt"), {
+        max: 1.5,
+        speed: 700,
         glare: true,
-        "max-glare": 0.2,
-        scale: 1.02
+        "max-glare": 0.06,
+        scale: 1.004
+    });
+    VanillaTilt.init(document.querySelectorAll(".project-card.tilt"), {
+        max: 3,
+        speed: 700,
+        glare: true,
+        "max-glare": 0.08,
+        scale: 1.008
     });
 };
 document.body.appendChild(script);
