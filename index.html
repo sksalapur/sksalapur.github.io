@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shashank Salapur | Developer</title>
-    <meta name="description" content="Android, Systems & Backend Engineer. Building complete, deployed software—from OBD2 & audio HAL pipelines to full-stack AI backends.">
+    <meta name="description" content="Android, Systems & Backend Engineer. Building complete, deployed software—from AOSP 17 ROMs, Linux 6.6 kernels, OBD2 & audio HAL pipelines to full-stack AI backends.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" href="style.css">
@@ -75,7 +75,7 @@
                 <h2><i class="fas fa-bolt"></i> What I Do</h2>
             </div>
             <div class="about-card glass">
-                <p>I'm a developer comfortable across the full stack—from <strong>low-level Android systems &amp; hardware pipelines</strong> to <strong>cloud backends &amp; AI</strong>. My sweet spot is building <strong>complete, deployed products</strong>, not just prototypes.</p>
+                <p>I'm a developer comfortable across the full stack—from <strong>AOSP/Android 17 ROMs, Linux 6.6 kernels &amp; hardware pipelines</strong> to <strong>cloud backends &amp; AI</strong>. My sweet spot is building <strong>complete, deployed products</strong>, not just prototypes.</p>
                 <p>Every project here has a README, a real use case, and code that runs in production.</p>
             </div>
         </section>
@@ -95,6 +95,8 @@
                         <span class="tag">Dagger Hilt</span>
                         <span class="tag">WorkManager</span>
                         <span class="tag">Room DB</span>
+                        <span class="tag">USB OTG / SAF</span>
+                        <span class="tag">FFmpegKit</span>
                         <span class="tag">Bluetooth RFCOMM</span>
                         <span class="tag">Android Auto</span>
                     </div>
@@ -104,12 +106,14 @@
                     <div class="tags">
                         <span class="tag">C / C++</span>
                         <span class="tag">Java</span>
+                        <span class="tag">AOSP / ROM Bring-Up</span>
+                        <span class="tag">Linux 6.6 Kernel</span>
+                        <span class="tag">SELinux / HIDL</span>
+                        <span class="tag">ADPF / PowerHAL</span>
                         <span class="tag">Android HAL / JNI</span>
-                        <span class="tag">USB DAC Audio</span>
                         <span class="tag">LSPosed / Xposed</span>
                         <span class="tag">OBD2 / ISO-TP</span>
                         <span class="tag">AGSL Shaders</span>
-                        <span class="tag">Foreground Services</span>
                     </div>
                 </div>
                 <div class="skill-category glass">
@@ -192,10 +196,58 @@
 
             <!-- Projects Grid -->
             <div class="project-grid">
+                <!-- VoltageOS 6.4 & Project Infinity X 4.3 -->
+                <div class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>🤖 Android 17 ROMs <span class="badge-new">NEW</span></h3>
+                    </div>
+                    <p class="project-subtitle">VoltageOS 6.4 &amp; Project Infinity X 4.3 (camellia)</p>
+                    <p class="project-desc">Unofficial Android 17 (cp2a) builds, manifests &amp; OTA feeds for Redmi Note 10 5G / 10T 5G / POCO M3 Pro 5G (M2103K19I verified, Enforcing, 0 crashes). Ships FLUX 6.6 v1.2, MiuiCamera + Aperture, MiRemote, 5G NR SA, recovery touch &amp; SD/AAC VBR fixes.</p>
+                    <div class="card-links">
+                        <a href="https://github.com/sksalapur/voltage_camellia" target="_blank"><i class="fab fa-github"></i> VoltageOS 6.4</a>
+                        <a href="https://github.com/sksalapur/infinity_camellia" target="_blank"><i class="fab fa-github"></i> Infinity X 4.3</a>
+                        <a href="https://t.me/camellia_builds_by_sks" target="_blank"><i class="fab fa-telegram"></i> Telegram</a>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech aosp">Android 17 / AOSP</span>
+                        <span class="tech selinux">SELinux Enforcing</span>
+                        <span class="tech obd">MT6833</span>
+                    </div>
+                </div>
+
+                <!-- FLUX 6.6 Kernel -->
+                <a href="https://github.com/sksalapur/kernel_xiaomi_mt6833" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>🐧 FLUX 6.6 Kernel <span class="badge-new">NEW</span></h3>
+                    </div>
+                    <p class="project-subtitle">Linux 6.6.30-Flux-v1.2 (+ Optional KernelSU v3.3.2)</p>
+                    <p class="project-desc">Fork of SantiPT007 (26 commits ahead): EEVDF, Mali r49p1, MGLRU + lz4/zstd ZRAM, BBR/FQ/WireGuard, kCFI/BTI/MTE &amp; 279 modules. Measured on M2103K19I: SystemUI jank 15.75% &rarr; 5.19% (&minus;67%), p95 57 &rarr; 34 ms, GPU stalls 102 &rarr; 52.</p>
+                    <div class="tech-stack">
+                        <span class="tech kernel">Linux 6.6</span>
+                        <span class="tech c">C</span>
+                        <span class="tech selinux">KernelSU</span>
+                    </div>
+                </a>
+
+                <!-- BitDock -->
+                <a href="https://github.com/sksalapur/BitDock" target="_blank" class="project-card glass tilt" data-tilt>
+                    <div class="project-header">
+                        <h3>🎧 BitDock <span class="badge-new">NEW</span></h3>
+                    </div>
+                    <p class="project-subtitle">Offline USB OTG DAP Sync &amp; FFmpeg Transcoder</p>
+                    <p class="project-desc">Cold-start USB Mass Storage pairing, single-threaded persistable SAF mirroring, Smart Codec (AAC&rarr;MP3 320k CBR, ALAC&rarr;FLAC), ID3v2.3 sanitizer, codec-weighted quality checks, corrupt-audio slice scanner &amp; 24 passing unit tests.</p>
+                    <div class="tech-stack">
+                        <span class="tech kotlin">Kotlin 2.0</span>
+                        <span class="tech compose">Compose M3</span>
+                        <span class="tech ffmpeg">FFmpegKit</span>
+                        <span class="tech telegram">USB OTG / SAF</span>
+                    </div>
+                </a>
+
                 <!-- Bypass Audiophile Engine -->
                 <a href="https://github.com/sksalapur/Bypass-Audio-Engine" target="_blank" class="project-card glass tilt" data-tilt>
                     <div class="project-header">
-                        <h3>💎 Bypass Audio Engine <span class="badge-new">NEW</span></h3>
+                        <h3>💎 Bypass Audio Engine</h3>
                     </div>
                     <p class="project-subtitle">Zero-Latency Android Audio HAL Mod &amp; Companion</p>
                     <p class="project-desc">Bypasses Android AudioFlinger 48 kHz resampling up to 384 kHz with 0.05 ms lock-free ALSA telemetry polling, Bluetooth RFCOMM TWS ANC/battery control, live widgets, and a Compose + WebUI (:9090) suite.</p>
@@ -209,7 +261,7 @@
                 <!-- LHDC for Camellia -->
                 <a href="https://github.com/sksalapur/LHDC-For-Camellia" target="_blank" class="project-card glass tilt" data-tilt>
                     <div class="project-header">
-                        <h3>📡 LHDC for Camellia <span class="badge-new">NEW</span></h3>
+                        <h3>📡 LHDC for Camellia</h3>
                     </div>
                     <p class="project-subtitle">Native C Codec Shim &amp; Binary Patchset (48kHz/24-bit)</p>
                     <p class="project-desc">Enables up to 1000 kbps LHDC V3/V5 on MediaTek Dimensity 700 via a native C V3&rarr;V5 ABI shim, 2-frame A2DP batching, Fluoride TX queue tuning, Dalvik Smali fixes &amp; WebUI tuner.</p>
@@ -322,6 +374,35 @@
 
             <h3 class="more-projects-heading"><i class="fas fa-code-branch"></i> Open-Source Contributions &amp; Additional Work</h3>
             <div class="more-projects-grid">
+                <div class="mini-project-card glass">
+                    <h4>mtk_5g_sa <span class="mini-project-tag">Upstream Cherry-Pick</span></h4>
+                    <p>Native 188-line C++ HIDL IMtkRadioEx daemon enabling 5G NR SA provisioning at boot &amp; SIM hot-swap (7 files, +235 LOC), cherry-picked into cristidclxvi/android_device_xiaomi_camellia (lineage-24.0).</p>
+                    <div class="mini-project-links">
+                        <a href="https://github.com/cristidclxvi/android_device_xiaomi_camellia/commit/e15c1758b6e1da46dbc9539a4d9c788eb4c5e2b7" target="_blank"><i class="fab fa-github"></i> Commit e15c1758</a>
+                    </div>
+                </div>
+                <div class="mini-project-card glass">
+                    <h4>MIUI 14 Camera <span class="mini-project-tag">Android 17 · C++ / Java</span></h4>
+                    <p>Stock V14.0.6.0.TKSINXM running natively on Android 17 alongside Aperture via Surface::connect vtable patching (zero libgui_shim), patchelf-0_9, classes4.dex stubs, 48 MP &amp; 120 fps HSR_120.</p>
+                    <div class="mini-project-links">
+                        <a href="https://github.com/sksalapur/android_device_xiaomi_miuicamera-camellia" target="_blank"><i class="fab fa-github"></i> Repo</a>
+                    </div>
+                </div>
+                <div class="mini-project-card glass">
+                    <h4>AdpfMtkBridge <span class="mini-project-tag">PowerHAL · C++</span></h4>
+                    <p>Open-source PowerHAL bridge into /proc/perfmgr_powerhal/ioctl_powerhal_adpf (64-slot mSessionId&harr;sid map, ADPF_MAX_THREAD=32, 8 guarded hooks) plus sysfs HBM support.</p>
+                    <div class="mini-project-links">
+                        <a href="https://github.com/sksalapur/hardware_voltage_interfaces" target="_blank"><i class="fab fa-github"></i> Voltage</a>
+                        <a href="https://github.com/sksalapur/android_hardware_lineage_interfaces" target="_blank"><i class="fab fa-github"></i> Infinity X</a>
+                    </div>
+                </div>
+                <div class="mini-project-card glass">
+                    <h4>15 Patched AOSP Forks <span class="mini-project-tag">camellia · MT6833</span></h4>
+                    <p>Downstream forks for device tree, Wi-Fi, Bluetooth, frameworks/av (Codec2 fence leak), recovery DRM, FMRadio LP64, MultiHAL sensors, sepolicy, vendor_voltage, IMS &amp; 4.14 fallback. Credits: SantiPT007, cristidclxvi, fieldmar, C. Songis, techyminati.</p>
+                    <div class="mini-project-links">
+                        <a href="https://github.com/sksalapur?tab=repositories" target="_blank"><i class="fab fa-github"></i> All Forks</a>
+                    </div>
+                </div>
                 <div class="mini-project-card glass">
                     <h4>iDroid <span class="mini-project-tag">OSS PR · C++ / Metal</span></h4>
                     <p>Contributed C++/C/Go &amp; Metal patch to tiann/iDroid fixing Adreno 830 GPU mode, Spotlight CPU spin, and IconServices vm_copy bounds.</p>

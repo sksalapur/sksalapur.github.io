@@ -544,6 +544,32 @@ section {
 .lsposed { border-bottom: 2px solid #FF416C; }
 .react { border-bottom: 2px solid #61DAFB; }
 .vite { border-bottom: 2px solid #646CFF; }
+.aosp { border-bottom: 2px solid #3DDC84; }
+.kernel { border-bottom: 2px solid #FCC624; }
+.selinux { border-bottom: 2px solid #2DD4BF; }
+.ffmpeg { border-bottom: 2px solid #FF4500; }
+
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 18px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.card-links a {
+    color: var(--accent-cyan);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    position: relative;
+    z-index: 2;
+}
+
+.card-links a:hover {
+    text-decoration: underline;
+}
 
 /* Grid Layout */
 .project-grid {
@@ -604,6 +630,7 @@ section {
     font-size: 1.1rem;
     margin-bottom: 8px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     gap: 8px;
@@ -617,6 +644,7 @@ section {
     padding: 2px 8px;
     border-radius: 4px;
     font-weight: 600;
+    white-space: nowrap;
 }
 
 .mini-project-card p {

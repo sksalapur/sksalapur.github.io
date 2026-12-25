@@ -35,9 +35,10 @@ interactiveElements.forEach(el => {
 const textElement = document.querySelector('.typewriter-text');
 const phrases = [
     "Building Things That Actually Ship",
-    "Android | Kotlin | Jetpack Compose",
+    "Android | Kotlin | Jetpack Compose | FFmpeg",
+    "AOSP 17 ROMs | Linux 6.6 Kernel | ADPF",
     "Python | FastAPI | Next.js & RAG",
-    "Audio HAL | Native C | ML Pipelines"
+    "Audio HAL | Native C++ | HIDL | SELinux"
 ];
 let phraseIndex = 0;
 let letterIndex = 0;
